@@ -1,0 +1,17 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node (if you add a backend later)
+node_modules/
+npm-debug.log*
+
+# Environment variables
+.env
+.env.local
